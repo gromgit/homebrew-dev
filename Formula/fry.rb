@@ -9,11 +9,12 @@ class Fry < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/gromgit/dev"
-    sha256 cellar: :any, arm64_golden_gate: "61f665f82889604b85b5b583e8a8b06b212174b6db7fad063d86b33ac51a4c8c"
-    sha256 cellar: :any, arm64_tahoe:       "c2574f418fde5d2e7e65801b87ddef206a5afc9e397b173570b30bef66ef4772"
-    sha256 cellar: :any, arm64_sequoia:     "e9c3014840cc56d161b3149aa08efacc60ceb27d582e5f19bc355d7dec56b827"
-    sha256 cellar: :any, arm64_linux:       "08beb7f1200b2eec469d5f238bf4e8f03384920c2e6dda76c903ef2128c16219"
-    sha256 cellar: :any, x86_64_linux:      "df1183dd7daeae53f301dd4ad7ed079cafb4ca387d57fbd04ec0310a15e12cac"
+    manifest_sha256 "46c59327037f3114e3332eb4aa88c481bdd5b9fae123f111db6f1d892840bf86"
+    sha256 cellar: :any, arm64_golden_gate: "a438ed0e01a659f73723cb2100f8119ff216ec8e0a448f4ce1667dd27384d84c"
+    sha256 cellar: :any, arm64_tahoe:       "240901a34a6c381944f96f621c37fb79b24b152da46b7faf759ad589d74ab319"
+    sha256 cellar: :any, arm64_sequoia:     "b80089fc8790acc0be97a6c4600f0e08fd09a71b56f37a664b050a96ee2e40bd"
+    sha256 cellar: :any, arm64_linux:       "81e6e1e8bc761b52f56af7937fa2e9e5db53f6657f9ff3ae6d5bcfb38181b050"
+    sha256 cellar: :any, x86_64_linux:      "db5f25857427a06fb446cb9c24b3a9f48d8f101ebedf84ec4175597c229c4271"
   end
 
   depends_on "curl"
