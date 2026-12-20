@@ -3,8 +3,8 @@ class Fry < Formula
   homepage "https://fatscript.org/en/"
   # puil from git tag to get submodules
   url "https://gitlab.com/fatscript/fry.git",
-    tag:      "v4.7.0",
-    revision: "d705bff8a938c2491e87e4d31a6d0e05d55d514f"
+    tag:      "v4.8.0",
+    revision: "41379766bad694b673b5d14050ecf096fde60da9"
   license "GPL-3.0-only"
 
   bottle do
